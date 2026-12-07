@@ -1,6 +1,6 @@
 ---
 name: csv-clean
-description: Clean a messy CSV file before analysis: trim whitespace, drop empty rows and columns, dedupe rows, normalize headers to snake_case, and report what changed. Works in Claude Code, Codex, and Gemini CLI as a skill, and in ChatGPT or Gemini chat as a pasted playbook. Use when a spreadsheet export is full of blank rows, headers with spaces, or duplicate rows.
+description: "Clean a messy CSV file before analysis: trim whitespace, drop empty rows and columns, dedupe rows, normalize headers to snake_case, and report what changed. Works in Claude Code, Codex, and Gemini CLI as a skill, and in ChatGPT or Gemini chat as a pasted playbook. Use when a spreadsheet export is full of blank rows, headers with spaces, or duplicate rows."
 ---
 
 # CSV clean
